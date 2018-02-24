@@ -1,1 +1,4 @@
-API
+* Create
+* Read
+* Update
+* Delete
