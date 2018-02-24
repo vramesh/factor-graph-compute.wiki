@@ -11,4 +11,4 @@
     * deletes factor graph with given id **fg_id**
 * factor_graph.run(fg_id, terminating_condition)
     * runs factor graph with given id **fg_id**
-    * **terminating_condition*, a condition to check during run for factor graph to know when to stop running (e.g. convergence)
+    * **terminating_condition**, a condition to check during run for factor graph to know when to stop running (e.g. convergence)
