@@ -1,8 +1,8 @@
 Welcome to FactorGraph! Read our documentation below.
 
 ## APIs
-* [Problem](https://pages.github.com/)
-* [FactorGraph](https://pages.github.com/)
-* [Node](https://pages.github.com/)
-* [PubSub](https://pages.github.com/)
-* [State](https://pages.github.com/)
+* [Problem](https://github.com/vramesh/factor-graph-compute/wiki/Problem)
+* [FactorGraph](https://github.com/vramesh/factor-graph-compute/wiki/FactorGraph)
+* [Node](https://github.com/vramesh/factor-graph-compute/wiki/Node)
+* [PubSub](https://github.com/vramesh/factor-graph-compute/wiki/PubSub)
+* [State](https://github.com/vramesh/factor-graph-compute/wiki/State)
