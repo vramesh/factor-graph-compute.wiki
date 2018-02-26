@@ -1,4 +1,23 @@
 ## Methods
+
+*** 
+
+#### factor_graph.create
+
+    factor_graph.create(input_data)
+
+##### Parameters
+
+1. `input_data` - input
+
+##### Returns 
+
+`fg_id` - a unique id for the factor graph the function just create
+
+
+
+
+## Methods
 * create(input_data)
     * converts 2d array into factor graph
     * **input_data** is a 2d array
