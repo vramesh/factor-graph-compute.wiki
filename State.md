@@ -1,7 +1,3 @@
-* Create
-* Read
-* Update
-* Delete
 
 #### state.create
 
