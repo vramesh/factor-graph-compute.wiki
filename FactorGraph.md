@@ -1,7 +1,5 @@
 ## Methods
 
-*** 
-
 #### factor_graph.create
 
     factor_graph.create(input_data)
