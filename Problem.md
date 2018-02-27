@@ -8,10 +8,10 @@
 
 ##### Parameters
 
-1. `path_to_file` - specifies path to file with data
-2. `config` - (optional) specifies configuration for problem, set to defaults from paper
+1. `string` - `path_to_file` - specifies a path to file with data
+2. `string` - `config` - (optional) a path to JSON file specifying configuration for problem, set to defaults from paper (Subject to Change)
 
 ##### Returns 
 
-`solutions` - json object containing values of variables e.g. {x_1: ~, ..., x_n: ~}
+`JSON Object` - `solutions` - JSON object containing values of variables e.g. {x_1: ~, ..., x_n: ~}
 
