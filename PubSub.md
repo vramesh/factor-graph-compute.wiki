@@ -42,3 +42,11 @@ TBD
 ##### Description
 
 TBD
+
+#### subscriber.subscribe()
+
+    subscriber.subscribe(channel)
+
+##### Description
+
+TBD
