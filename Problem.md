@@ -1,7 +1,5 @@
 ## Methods
 
-*** 
-
 #### problem.solve
 
     problem.solve(path_to_file [, config])
