@@ -6,6 +6,10 @@
 
     problem.solve(path_to_file [, config])
 
+##### Description
+
+TBD
+
 ##### Parameters
 
 1. `string` - `path_to_file` - specifies a path to file with data
