@@ -24,7 +24,7 @@ Create new factor graph with states, initial messages and update functions speci
 
 ##### Description
 
-TBD
+Read the current messages from all edges of the factor graph with id `factor_graph_id`
 
 ##### Parameters
 
@@ -60,7 +60,7 @@ TBD
 
 ##### Description
 
-TBD
+Delete the factor graph with id `factor_graph_id`
 
 ##### Parameters
 
@@ -78,7 +78,7 @@ TBD
 
 ##### Description
 
-TBD
+Run the factor graph with id `factor_graph_id`and stop the process when `terminating_condition` are met
 
 ##### Parameters
 
