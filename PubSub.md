@@ -1,4 +1,7 @@
-## Attribute 
+## Classes and Attributes
+
+
+### Publisher 
 
 #### pubSub.publisher
 
@@ -10,7 +13,7 @@ TBD
 
 ***
 
-#### pubSub.channel
+### Channel
 
     pubSub.channel
 
@@ -20,7 +23,7 @@ TBD
 
 ***
 
-#### pubSub.subscriber
+### Subscriber
 
     pubSub.subscriber
 
