@@ -1,9 +1,3 @@
-* Publisher
-* Channel
-* Subscriber
-
-***
-
 #### pubSub.publisher
 
     pubSub.publisher(TBD)
