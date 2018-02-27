@@ -6,3 +6,4 @@ Welcome to FactorGraph! Read our documentation below.
 * [Node](https://github.com/vramesh/factor-graph-compute/wiki/Node)
 * [PubSub](https://github.com/vramesh/factor-graph-compute/wiki/PubSub)
 * [State](https://github.com/vramesh/factor-graph-compute/wiki/State)
+* [Edge](https://github.com/vramesh/factor-graph-compute/wiki/Edge)
