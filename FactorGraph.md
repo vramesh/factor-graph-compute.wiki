@@ -8,29 +8,33 @@
 
 ##### Description
 
-Create new factor graph with 
+Create new factor graph with states, initial messages and update functions specified in `input_data`
 
 ##### Parameters
 
-1. `input_data` - input
+1. `dictionary` - `input_data` - input TBD
 
 ##### Returns 
 
-`factor_graph_id(integer)` - a unique id for the factor graph the function just create
+`integer` - a unique id for the factor graph the function just create
 
 ***
 
 #### factor_graph.read
 
-    factor_graph.read(fg_id)
+    factor_graph.read(factor_graph_id)
+
+##### Description
+
+TBD
 
 ##### Parameters
 
-1. `factor_graph_id` - an unique id of a factor graph that has already been built
+1. `int` - `factor_graph_id` - an unique id of a factor graph that has already been built
 
 ##### Returns 
 
-`current_messages(dictionary)` - a dictionary that maps edges of the factor graph with `factor_graph_id` to their current messages
+`dictionary` - a dictionary that maps edges of the factor graph with `factor_graph_id` to their current messages
 
 ***
 
@@ -38,13 +42,17 @@ Create new factor graph with
 
     factor_graph.update(factor_graph_id)
 
+##### Description
+
+TBD
+
 ##### Parameters
 
-1. `factor_graph_id` - an unique id of a factor graph that has already been built
+1. `int` - `factor_graph_id` - an unique id of a factor graph that has already been built
 
 ##### Returns 
 
-`dictionary` - a dictionary that maps edges of the factor graph with `factor_graph_id` to their current messages
+TBD
 
 ***
 
@@ -52,26 +60,33 @@ Create new factor graph with
 
     factor_graph.delete(factor_graph_id)
 
+##### Description
+
+TBD
+
 ##### Parameters
 
-1. `factor_graph_id` - an unique id of a factor graph that has already been built
+1. `int` - `factor_graph_id` - an unique id of a factor graph that has already been built
 
 ##### Returns 
 
-`dictionary` - a dictionary that maps edges of the factor graph with `factor_graph_id` to their current messages
+`boolean` - a boolean value indicating `true` if a factor graph with `factor_graph_id` exists
 
+***
 
-## Methods
-* create(input_data)
-    * converts 2d array into factor graph
-    * **input_data** is a 2d array
-    * returns **fg_id**, an int that is the factor graph id 
-* read(fg_id)
-    * prints out current values of nodes and edges for factor graph with given id **fg_id**
-* update(fg_id)
-    * update parameters for factor graph with given id **fg_id**
-* delete(fg_id)
-    * deletes factor graph with given id **fg_id**
-* run(fg_id, terminating_condition)
-    * runs factor graph with given id **fg_id**
-    * **terminating_condition**, a condition to check during run for factor graph to know when to stop running (e.g. convergence)
+#### factor_graph.run
+
+    factor_graph.run(factor_graph_id, terminating_condition)
+
+##### Description
+
+TBD
+
+##### Parameters
+
+1. `int` - `factor_graph_id` - an unique id of a factor graph that has already been built
+2. `TBD` - `terminating_condition` TBD (could either choose function format or string format (choice of \"number_iteration\", \"convergence_threshold\", etc.)) (a condition to check during run for factor graph to know when to stop running)
+
+##### Returns 
+
+TBD
