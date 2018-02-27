@@ -3,9 +3,17 @@
 
 ### Publisher 
 
-#### pubSub.publisher
+#### pubSub.publish()
 
-    pubSub.publisher
+    pubSub.publish()
+
+##### Description
+
+TBD
+
+#### pubSub.create()
+
+    pubSub.create()
 
 ##### Description
 
@@ -15,7 +23,7 @@ TBD
 
 ### Channel
 
-    pubSub.channel
+    channel.create()
 
 ##### Description
 
@@ -25,7 +33,7 @@ TBD
 
 ### Subscriber
 
-    pubSub.subscriber
+    subscriber.create()
 
 ##### Description
 
