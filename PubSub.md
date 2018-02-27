@@ -1,16 +1,10 @@
+## Attribute 
+
 #### pubSub.publisher
 
-    pubSub.publisher(TBD)
+    pubSub.publisher
 
 ##### Description
-
-TBD
-
-##### Parameters
-
-TBD
-
-##### Returns 
 
 TBD
 
@@ -18,17 +12,9 @@ TBD
 
 #### pubSub.channel
 
-    pubSub.channel(TBD)
+    pubSub.channel
 
 ##### Description
-
-TBD
-
-##### Parameters
-
-TBD
-
-##### Returns 
 
 TBD
 
@@ -36,16 +22,8 @@ TBD
 
 #### pubSub.subscriber
 
-    pubSub.subscriber(TBD)
+    pubSub.subscriber
 
 ##### Description
-
-TBD
-
-##### Parameters
-
-TBD
-
-##### Returns 
 
 TBD
