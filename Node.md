@@ -1,3 +1,4 @@
+## Methods
 
 #### node.messagePass
 
