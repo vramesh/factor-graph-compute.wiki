@@ -23,6 +23,8 @@ TBD
 
 ### Channel
 
+#### channel.create()
+
     channel.create()
 
 ##### Description
@@ -32,6 +34,8 @@ TBD
 ***
 
 ### Subscriber
+
+#### subscriber.create()
 
     subscriber.create()
 
