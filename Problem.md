@@ -6,7 +6,7 @@
 
 ##### Description
 
-A wrapper function around the entire factor graph computation. Users simply run problem.solve() without worrying about the behind-the-scenes computations, and the answer is returned.
+A wrapper function around the entire factor graph computation. Users simply run this method without worrying about the behind-the-scenes computations, and the answer is returned.
 
 ##### Parameters
 
