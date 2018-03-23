@@ -10,11 +10,11 @@ Populates nodes and edges within the factor graph
 
 ##### Parameters
 
-None
+Method takes no parameters.
 
 ##### Returns 
 
-Method has no return type
+Method does not return.
 
 ***
 
