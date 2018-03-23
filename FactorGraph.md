@@ -1,5 +1,24 @@
 ## Methods
 
+#### factor_graph.initialize_nodes_and_edges
+
+    factor_graph.initialize_nodes_and_edges()
+
+##### Description
+
+Populates nodes and edges within the factor graph
+
+##### Parameters
+
+None
+
+##### Returns 
+
+Method has no return type
+
+***
+
+
 #### factor_graph.create
 
     factor_graph.create(input_data)
